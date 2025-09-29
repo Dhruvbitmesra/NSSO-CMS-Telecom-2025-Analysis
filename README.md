@@ -83,11 +83,4 @@ This analysis provides an **evidence base** for policymakers and stakeholders to
 
 ---
 
-## 📷 Dashboard Preview  
 
-Here’s a preview of the **Power BI dashboard** created for the project:  
-
-![Dashboard Preview](9202b71e-4ee5-45dd-8e99-d086fce59249.png)  
-
-
----
