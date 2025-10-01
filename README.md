@@ -6,7 +6,7 @@ This repository presents an **in-depth analysis** of the **MOSPI NSSO CMS Teleco
 
 ---
 
-## 📑 Indicators Covered  
+## 📑 Indicators Covered
 
 The analysis is based on **Tables 6–12.1 and 15** from the NSSO CMS Telecom 2025 report:  
 
